@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "hero": {
+    "headline": [
+      "Live FOH",
+      "Broadcast Audio",
+      "Mixing & Mastering."
+    ],
+    "lead": "베링거 X32로 4년째 현장 FOH와 유튜브 송출을 운용하고, REAPER로 라이브 밴드의 보컬과 악기를 믹싱·마스터링합니다.",
+    "readout": [
+      {
+        "k": "CONSOLE",
+        "v": "Behringer X32",
+        "hot": false
+      },
+      {
+        "k": "EXPERIENCE",
+        "v": "4년차",
+        "hot": false
+      },
+      {
+        "k": "FOH",
+        "v": "Main LR",
+        "hot": false
+      },
+      {
+        "k": "STREAM",
+        "v": "Mix Bus 9 · 10",
+        "hot": true
+      },
+      {
+        "k": "DAW",
+        "v": "REAPER",
+        "hot": false
+      },
+      {
+        "k": "MASTER CEILING",
+        "v": "−1.0 dBTP",
+        "hot": false
+      }
+    ],
+    "overview": [
+      {
+        "index": "01 — LIVE FOH",
+        "title": "현장 소리",
+        "text": "X32 4년차. 축제와 학교 행사 현장에서 Main LR, Matrix 벽 스피커, 스테이지 모니터 라우팅과 FOH 밸런스를 맡습니다."
+      },
+      {
+        "index": "02 — BROADCAST",
+        "title": "유튜브 송출",
+        "text": "같은 입력을 Mix Bus 9·10 스테레오 페어로 분리해 보내고, 송출 버스에서 밸런스와 음압을 따로 잡습니다."
+      },
+      {
+        "index": "03 — STUDIO",
+        "title": "믹싱 · 마스터링",
+        "text": "REAPER로 라이브 밴드 멀티트랙의 보컬과 악기를 믹싱·마스터링합니다. 고교 방송부 부장으로 촬영·편집·운영을 총괄했습니다."
+      }
+    ]
+  },
+  "works": [
+    {
+      "layout": "feature",
+      "kicker": "LIVE BAND · 2026",
+      "title": "진양고 축제 〈월아한마당〉 밴드부 라이브",
+      "body": "교내 축제 《월아한마당》 밴드부 ‘인트로’ 무대. 카메라 4대 멀티캠과 X32 믹서 음원으로 촬영·편집하고, REAPER에서 보컬과 밴드 사운드를 믹싱·마스터링했습니다.",
+      "tags": [
+        "Multicam Direction & Edit",
+        "Vocal & Band Mix",
+        "Mastering · REAPER"
+      ],
+      "videos": [
+        {
+          "title": "〈사랑하긴 했었나요〉",
+          "artist": "잔나비",
+          "sub": "밴드부 인트로 · 2026 월아한마당",
+          "url": "https://youtu.be/jlkpCuE3ZVU",
+          "thumb": "https://i.ytimg.com/vi/jlkpCuE3ZVU/maxresdefault.jpg"
+        },
+        {
+          "title": "〈넌 내게 반했어〉",
+          "artist": "노브레인",
+          "sub": "밴드부 인트로 · 2026 월아한마당",
+          "url": "https://youtu.be/ybqtLrj-CHE",
+          "thumb": "https://i.ytimg.com/vi/ybqtLrj-CHE/maxresdefault.jpg"
+        }
+      ],
+      "tools": []
+    },
+    {
+      "layout": "split",
+      "kicker": "LIVE BROADCAST · 2026",
+      "title": "스포츠 생중계 오디오 운용",
+      "body": "2026 진양고 스포츠리그 배구 생중계 — 1학년 vs 3학년 올스타전. 현장 음향과 생중계 송출 오디오를 운용했습니다.",
+      "tags": [
+        "Live Broadcast Audio",
+        "FOH · Stream"
+      ],
+      "videos": [
+        {
+          "title": "2026 진양고 스포츠리그 올스타전",
+          "artist": "배구",
+          "sub": "1학년 VS 3학년 · 배구 생중계",
+          "url": "https://youtu.be/82yiKwRdTHQ",
+          "thumb": "https://i.ytimg.com/vi/82yiKwRdTHQ/maxresdefault.jpg"
+        }
+      ],
+      "tools": []
+    },
+    {
+      "layout": "tools",
+      "kicker": "TOOLS BUILT · 2026",
+      "title": "직접 만든 음향·방송 소프트웨어",
+      "body": "방송부 현장 운영과 귀 훈련을 위해 직접 기획·제작한 웹 도구.",
+      "tags": [],
+      "videos": [],
+      "tools": [
+        {
+          "label": "WEB APP · GEAR & EVENT OPS",
+          "title": "방송부 장비·행사 관리 웹앱",
+          "desc": "진양고 방송부의 장비·케이블 점검과 반납, 행사 타임테이블, 파트별 담당 인원, 인수인계를 한 화면에서 관리하는 웹앱. 부원용 화면과 관리자 화면을 분리해 운영합니다.",
+          "list": [
+            "케이블·장비 체크 및 반납 토글",
+            "행사 타임테이블 · 진행 체크",
+            "파트별 담당 인원 · 인수인계 텍스트",
+            "클라우드 자동 저장 · 위치 사진"
+          ],
+          "url": "https://jbs-gear-check.vercel.app/",
+          "eqDemo": false
+        },
+        {
+          "label": "EAR TRAINING · PINK NOISE EQ",
+          "title": "X32 콘솔 감성 EQ 귀 트레이닝",
+          "desc": "좁은 공진이 솟는 대역을 찾는 ‘하울링 잡기’와 원음·+7 dB 부스트를 번갈아 듣는 ‘핑크 A/B’ 모드. 7밴드·15밴드·31밴드 난이도로 주파수 대역을 귀로 맞히는 훈련 앱입니다.",
+          "list": [],
+          "url": "",
+          "eqDemo": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tag": "LIVE FOH · BROADCAST — BEHRINGER X32",
+      "title": "학교 축제 현장 FOH와 유튜브 송출 분리 운용",
+      "meta": [
+        {
+          "k": "CONSOLE",
+          "v": "Behringer X32"
+        },
+        {
+          "k": "LINK",
+          "v": "X-USB 32×32"
+        },
+        {
+          "k": "OUT",
+          "v": "Main LR · Mix Bus 9·10 · Matrix 1·2"
+        }
+      ],
+      "problem": "강당 현장 PA 밸런스와 유튜브 라이브 송출 사운드를 같은 믹스로 보내면, 현장 룸 잔향과 악기 생소리 때문에 송출에서 보컬이 묻히거나 저역이 과하게 뜹니다. 게다가 X32 Producer의 물리 XLR 출력은 Out 1~8뿐이라 송출 버스를 아날로그로 뽑을 단자도 없습니다.",
+      "judgment": "현장(Main LR)과 송출 소리는 재생 환경이 완전히 다릅니다 — 강당 스피커와 폰·이어폰. 같은 믹스를 그대로 복사하면 한쪽은 반드시 손해이므로 버스를 분리해 송출 버스에서 밸런스와 음압을 한 번 더 잡아야 합니다. 아날로그 출력이 모자란 부분은 USB 카드로 PC/OBS에 직송해 우회합니다.",
+      "actions": [
+        "동일 입력을 **Mix Bus 9·10 스테레오 페어**로 분리해 송출 전용 밸런스·음압을 별도 조정",
+        "**X-USB 32×32** 카드로 PC/OBS에 직접 전송",
+        "현장 보조 스피커는 **Matrix 1·2**로 분리 — 빈 XLR 단자(Out 5·6 등)에 할당하고 거리 차이만큼 Delay 적용",
+        "스테이지 모니터는 Mix Bus 1·2 → Out 1·2로 분리, Main LR은 FOH 메인 스피커 전담"
+      ],
+      "specs": [
+        {
+          "k": "STREAM BUS",
+          "v": "Mix Bus 9 · 10 (Stereo)"
+        },
+        {
+          "k": "LINK",
+          "v": "X-USB 32×32"
+        },
+        {
+          "k": "WALL",
+          "v": "Matrix 1 · 2"
+        },
+        {
+          "k": "MONITOR",
+          "v": "Mix Bus 1·2 → Out 1·2"
+        }
+      ],
+      "result": "현장 볼륨을 수정해도 송출 밸런스가 망가지지 않는 안정적인 동시 송출 파이프라인을 확립했습니다. 같은 입력을 쓰더라도 출력 목적별로 버스를 나눠야 한다는 것이 이 작업의 기준입니다."
+    },
+    {
+      "tag": "SIDECHAIN · VOCAL BALANCE — BEHRINGER X32",
+      "title": "교회 찬양팀 백보컬 뭉개짐 해결 — X32 Ducker & EQ",
+      "meta": [
+        {
+          "k": "CONSOLE",
+          "v": "Behringer X32"
+        },
+        {
+          "k": "MODULE",
+          "v": "Gate Ducker (Sidechain)"
+        },
+        {
+          "k": "KEY",
+          "v": "Lead Vocal"
+        }
+      ],
+      "problem": "리드 보컬과 백보컬이 동시에 들어가는 후렴 구간에서 중역대가 겹치며 가사 전달력이 떨어지고, 백보컬이 뭉개져 들렸습니다.",
+      "judgment": "무작정 볼륨을 내리면 백보컬이 아예 사라집니다. 리드 보컬이 나올 때만 미세하게 자리를 비켜 주는 사이드체인 더킹(Ducker)으로 공간을 만들고, 주파수 역할을 나눠 중역대 겹침을 줄여야 했습니다. X32 더커는 대역이 아니라 전대역 볼륨을 누르는 방식이라 Range를 작게, 키 필터로 악기 블리드를 막는 설정이 핵심입니다.",
+      "actions": [
+        "백보컬 버스/채널에 **리드 보컬을 키(Key) 소스**로 건 더커 적용",
+        "처음 제안한 −2~−3 dB 세팅에서 “백보컬이 다 뭉개진다”는 실측 피드백을 받고, 전대역을 누르는 방식에 맞게 **Range 1.5~2 dB**로 축소",
+        "**Hold 0~5 ms · Release 약 180 ms**로 짧게, **Key HPF 약 300 Hz**로 저역 팝·공명에 의한 오작동 차단",
+        "Gate 세팅은 UTILITY Copy/Paste 대신 **LIBRARY** Gate 프리셋으로 저장·불러오기"
+      ],
+      "specs": [
+        {
+          "k": "RANGE",
+          "v": "1.5 – 2 dB"
+        },
+        {
+          "k": "HOLD",
+          "v": "0 – 5 ms"
+        },
+        {
+          "k": "RELEASE",
+          "v": "≈ 180 ms"
+        },
+        {
+          "k": "KEY HPF",
+          "v": "≈ 300 Hz"
+        }
+      ],
+      "result": "후렴 구간에서도 리드 가사 명료도를 유지하면서 백보컬 화음의 자연스러운 두께를 확보했습니다. 사이드체인 하나를 걸 때도 장비가 볼륨을 누르는 방식(전대역)을 먼저 이해하고 수치를 잡아야 한다는 점을 배웠습니다."
+    },
+    {
+      "tag": "MIXING · MASTERING — REAPER",
+      "title": "밴드부 무대 음원 보컬·마스터링 & 오버더빙 정돈",
+      "meta": [
+        {
+          "k": "DAW",
+          "v": "REAPER"
+        },
+        {
+          "k": "PLUGINS",
+          "v": "ReaPlugs · JS"
+        },
+        {
+          "k": "RENDER",
+          "v": "48 kHz · 24-bit WAV"
+        }
+      ],
+      "problem": "《월아한마당》 밴드부 〈사랑하긴 했었나요〉·〈넌 내게 반했어〉 등 무대 영상 음원과 별도 녹음한 오버더빙 보컬은 선명해서 반주 위에 붕 뜨기 쉽고, 폰 스피커로 들으면 스네어 피크와 음압 편차가 크게 들렸습니다.",
+      "judgment": "공간계(리버브·딜레이)를 채널에 직접 얹으면 나중에 수정하기 어렵고, 마스터 리미터를 과하게 누르면 드럼 타격감이 죽습니다. 보컬은 정리 → 음정 → 다이내믹 → 디에서 → 톤 순서로 쌓고, 공간계는 Send 트랙으로 분리하며, 마스터는 True Peak 상한만 지키고 음압은 별도로 맞추는 쪽이 수정에 유리합니다.",
+      "actions": [
+        "**ReaGate → ReaTune(Attack 45~60 ms) → ReaEQ(HPF 90 Hz, 280 Hz −2.5 dB) → ReaComp(3:1~4:1, GR −4~−6 dB) → ReaXcomp(6~8 kHz 디에서) → Saturation** 순서로 정리",
+        "공간계는 **Send(Dry −inf / Wet)** 트랙으로 분리 — ReaVerbate / ReaDelay",
+        "마스터는 **ReaLimit Ceiling −1.0 dBTP · True Peak ON**으로 유튜브·스트리밍 기준 음압(−14~−11 LUFS 범위) 확보"
+      ],
+      "specs": [
+        {
+          "k": "CEILING",
+          "v": "−1.0 dBTP · True Peak ON"
+        },
+        {
+          "k": "LOUDNESS",
+          "v": "−14 ~ −11 LUFS"
+        },
+        {
+          "k": "FX SEND",
+          "v": "Dry −inf · Wet (ReaVerbate / ReaDelay)"
+        }
+      ],
+      "result": "보컬을 다시 손봐도 공간계 트랙을 건드리지 않는 수정 유연성과, 폰 스피커에서도 무너지지 않는 모바일 재생 호환성을 동시에 확보했습니다."
+    }
+  ],
+  "ab": {
+    "before": "",
+    "after": ""
+  },
+  "contact": {
+    "email": "",
+    "instagram": "",
+    "name": ""
+  }
+}
