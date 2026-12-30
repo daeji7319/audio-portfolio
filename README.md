@@ -9,10 +9,15 @@ Live FOH · Broadcast Audio · Mixing & Mastering 포트폴리오 (정적 웹사
 
 1. Hero / Overview — Live FOH · Broadcast Audio · Mixing & Mastering
 2. Works — 라이브 밴드 영상(《월아한마당》), 배구 생중계, 방송부 장비·행사 관리 웹앱, EQ 귀 트레이닝 데모
-3. Signal Flow — X32 Live Signal Flow 인터랙티브 다이어그램 (Main LR / Mix Bus 9·10)
-4. Workflow — REAPER 보컬·마스터 체인 + Before/After A/B 플레이어
-5. Gear & Tools — Behringer X32, REAPER, Premiere Pro, CapCut, OBS Studio, Web
-6. Contact — 연락처 자리표시자
+3. Case Studies — 문제 / 판단 근거 / 실제 조치 / 결과 · 배운 점 4단계 실전 트러블슈팅 3건 (FOH·송출 버스 분리, 백보컬 더커, REAPER 보컬·마스터링)
+4. Signal Flow — X32 Live Signal Flow 인터랙티브 다이어그램 (Main LR / Mix Bus 9·10)
+5. Workflow — REAPER 보컬·마스터 체인 + Before/After A/B 플레이어
+6. Gear & Tools — Behringer X32, REAPER, Premiere Pro, CapCut, OBS Studio, Web
+7. Contact — 연락처 자리표시자
+
+## 인쇄 / PDF 저장
+
+히어로 영역과 Case Studies 섹션 헤더의 `인쇄 / PDF 저장` 버튼(`window.print()`)을 누르면 A4 세로 기준 인쇄 레이아웃(`@media print`)으로 출력됩니다. 오디오 데모·파일 선택기·버튼은 인쇄에서 자동으로 숨겨지고, 시그널 플로우는 인쇄 전용 요약 표로 출력됩니다.
 
 ## Before / After 음원 연결
 

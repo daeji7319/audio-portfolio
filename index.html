@@ -28,6 +28,7 @@
     </a>
     <nav class="site-nav" aria-label="주요 섹션">
       <a href="#works">Works</a>
+      <a href="#cases">Cases</a>
       <a href="#signal-flow"><span class="nav-full">Signal Flow</span><span class="nav-short">Flow</span></a>
       <a href="#workflow"><span class="nav-full">Workflow</span><span class="nav-short">Mixing</span></a>
       <a href="#tools"><span class="nav-full">Tools</span><span class="nav-short">Gear</span></a>
@@ -52,6 +53,10 @@
         <div class="hero-actions">
           <a class="btn btn-solid" href="#works">작업물 보기</a>
           <a class="btn btn-line" href="#signal-flow">X32 신호 흐름 보기</a>
+          <button class="btn btn-line no-print" type="button" data-print aria-label="인쇄 또는 PDF로 저장">
+            <svg class="btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8.5V4h10v4.5"/><rect x="4" y="8.5" width="16" height="7.5" rx="1.5"/><path d="M7 13.5h10V20H7z"/></svg>
+            인쇄 / PDF 저장
+          </button>
         </div>
       </div>
 
@@ -252,13 +257,169 @@
     </div>
   </section>
 
-  <!-- ================= 02 SIGNAL FLOW ================= -->
+  <!-- ================= 02 CASE STUDIES ================= -->
+  <section class="section" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <header class="section-head section-head-row">
+        <div class="section-head-main">
+          <p class="section-index">02 / CASE STUDIES</p>
+          <h2 id="cases-title">Case Studies — 문제 · 판단 · 조치 · 결과</h2>
+          <p class="section-desc">실제 현장에서 마주친 문제를 어떤 장비로, 왜 그렇게 판단해 풀었는지 정리한 실전 트러블슈팅 3건.</p>
+        </div>
+        <button class="btn btn-line btn-sm no-print print-btn" type="button" data-print aria-label="인쇄 또는 PDF로 저장">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8.5V4h10v4.5"/><rect x="4" y="8.5" width="16" height="7.5" rx="1.5"/><path d="M7 13.5h10V20H7z"/></svg>
+          인쇄 / PDF 저장
+        </button>
+      </header>
+
+      <div class="case-list">
+        <!-- CASE 01 -->
+        <article class="case" aria-labelledby="case-1-title">
+          <header class="case-head">
+            <div class="case-top">
+              <span class="case-no">CASE 01</span>
+              <span class="case-tag">LIVE FOH · BROADCAST — BEHRINGER X32</span>
+            </div>
+            <h3 id="case-1-title">학교 축제 현장 FOH와 유튜브 송출 분리 운용</h3>
+            <ul class="case-meta" aria-label="사용 장비">
+              <li><span>CONSOLE</span>Behringer X32</li>
+              <li><span>LINK</span>X-USB 32×32</li>
+              <li><span>OUT</span>Main LR · Mix Bus 9·10 · Matrix 1·2</li>
+            </ul>
+          </header>
+
+          <ol class="case-steps">
+            <li class="case-step">
+              <p class="case-step-label"><span>01</span>문제 / 환경</p>
+              <p class="case-step-text">강당 현장 PA 밸런스와 유튜브 라이브 송출 사운드를 같은 믹스로 보내면, 현장 룸 잔향과 악기 생소리 때문에 송출에서 보컬이 묻히거나 저역이 과하게 뜹니다. 게다가 X32 Producer의 물리 XLR 출력은 Out 1~8뿐이라 송출 버스를 아날로그로 뽑을 단자도 없습니다.</p>
+            </li>
+            <li class="case-step">
+              <p class="case-step-label"><span>02</span>판단 근거</p>
+              <p class="case-step-text">현장(Main LR)과 송출 소리는 재생 환경이 완전히 다릅니다 — 강당 스피커와 폰·이어폰. 같은 믹스를 그대로 복사하면 한쪽은 반드시 손해이므로 버스를 분리해 송출 버스에서 밸런스와 음압을 한 번 더 잡아야 합니다. 아날로그 출력이 모자란 부분은 USB 카드로 PC/OBS에 직송해 우회합니다.</p>
+            </li>
+            <li class="case-step case-step-action">
+              <p class="case-step-label"><span>03</span>실제 조치</p>
+              <ul class="case-actions">
+                <li>동일 입력을 <strong>Mix Bus 9·10 스테레오 페어</strong>로 분리해 송출 전용 밸런스·음압을 별도 조정</li>
+                <li><strong>X-USB 32×32</strong> 카드로 PC/OBS에 직접 전송</li>
+                <li>현장 보조 스피커는 <strong>Matrix 1·2</strong>로 분리 — 빈 XLR 단자(Out 5·6 등)에 할당하고 거리 차이만큼 Delay 적용</li>
+                <li>스테이지 모니터는 Mix Bus 1·2 → Out 1·2로 분리, Main LR은 FOH 메인 스피커 전담</li>
+              </ul>
+              <dl class="case-specs">
+                <div><dt>STREAM BUS</dt><dd>Mix Bus 9 · 10 (Stereo)</dd></div>
+                <div><dt>LINK</dt><dd>X-USB 32×32</dd></div>
+                <div><dt>WALL</dt><dd>Matrix 1 · 2</dd></div>
+                <div><dt>MONITOR</dt><dd>Mix Bus 1·2 → Out 1·2</dd></div>
+              </dl>
+            </li>
+            <li class="case-step">
+              <p class="case-step-label"><span>04</span>결과 / 배운 점</p>
+              <p class="case-step-text">현장 볼륨을 수정해도 송출 밸런스가 망가지지 않는 안정적인 동시 송출 파이프라인을 확립했습니다. 같은 입력을 쓰더라도 출력 목적별로 버스를 나눠야 한다는 것이 이 작업의 기준입니다.</p>
+            </li>
+          </ol>
+        </article>
+
+        <!-- CASE 02 -->
+        <article class="case" aria-labelledby="case-2-title">
+          <header class="case-head">
+            <div class="case-top">
+              <span class="case-no">CASE 02</span>
+              <span class="case-tag">SIDECHAIN · VOCAL BALANCE — BEHRINGER X32</span>
+            </div>
+            <h3 id="case-2-title">교회 찬양팀 백보컬 뭉개짐 해결 — X32 Ducker &amp; EQ</h3>
+            <ul class="case-meta" aria-label="사용 장비">
+              <li><span>CONSOLE</span>Behringer X32</li>
+              <li><span>MODULE</span>Gate Ducker (Sidechain)</li>
+              <li><span>KEY</span>Lead Vocal</li>
+            </ul>
+          </header>
+
+          <ol class="case-steps">
+            <li class="case-step">
+              <p class="case-step-label"><span>01</span>문제 / 환경</p>
+              <p class="case-step-text">리드 보컬과 백보컬이 동시에 들어가는 후렴 구간에서 중역대가 겹치며 가사 전달력이 떨어지고, 백보컬이 뭉개져 들렸습니다.</p>
+            </li>
+            <li class="case-step">
+              <p class="case-step-label"><span>02</span>판단 근거</p>
+              <p class="case-step-text">무작정 볼륨을 내리면 백보컬이 아예 사라집니다. 리드 보컬이 나올 때만 미세하게 자리를 비켜 주는 사이드체인 더킹(Ducker)으로 공간을 만들고, 주파수 역할을 나눠 중역대 겹침을 줄여야 했습니다. X32 더커는 대역이 아니라 전대역 볼륨을 누르는 방식이라 Range를 작게, 키 필터로 악기 블리드를 막는 설정이 핵심입니다.</p>
+            </li>
+            <li class="case-step case-step-action">
+              <p class="case-step-label"><span>03</span>실제 조치</p>
+              <ul class="case-actions">
+                <li>백보컬 버스/채널에 <strong>리드 보컬을 키(Key) 소스</strong>로 건 더커 적용</li>
+                <li>처음 제안한 −2~−3 dB 세팅에서 “백보컬이 다 뭉개진다”는 실측 피드백을 받고, 전대역을 누르는 방식에 맞게 <strong>Range 1.5~2 dB</strong>로 축소</li>
+                <li><strong>Hold 0~5 ms · Release 약 180 ms</strong>로 짧게, <strong>Key HPF 약 300 Hz</strong>로 저역 팝·공명에 의한 오작동 차단</li>
+                <li>Gate 세팅은 UTILITY Copy/Paste 대신 <strong>LIBRARY</strong> Gate 프리셋으로 저장·불러오기</li>
+              </ul>
+              <dl class="case-specs">
+                <div><dt>RANGE</dt><dd>1.5 – 2 dB</dd></div>
+                <div><dt>HOLD</dt><dd>0 – 5 ms</dd></div>
+                <div><dt>RELEASE</dt><dd>≈ 180 ms</dd></div>
+                <div><dt>KEY HPF</dt><dd>≈ 300 Hz</dd></div>
+              </dl>
+            </li>
+            <li class="case-step">
+              <p class="case-step-label"><span>04</span>결과 / 배운 점</p>
+              <p class="case-step-text">후렴 구간에서도 리드 가사 명료도를 유지하면서 백보컬 화음의 자연스러운 두께를 확보했습니다. 사이드체인 하나를 걸 때도 장비가 볼륨을 누르는 방식(전대역)을 먼저 이해하고 수치를 잡아야 한다는 점을 배웠습니다.</p>
+            </li>
+          </ol>
+        </article>
+
+        <!-- CASE 03 -->
+        <article class="case" aria-labelledby="case-3-title">
+          <header class="case-head">
+            <div class="case-top">
+              <span class="case-no">CASE 03</span>
+              <span class="case-tag">MIXING · MASTERING — REAPER</span>
+            </div>
+            <h3 id="case-3-title">밴드부 무대 음원 보컬·마스터링 &amp; 오버더빙 정돈</h3>
+            <ul class="case-meta" aria-label="사용 장비">
+              <li><span>DAW</span>REAPER</li>
+              <li><span>PLUGINS</span>ReaPlugs · JS</li>
+              <li><span>RENDER</span>48 kHz · 24-bit WAV</li>
+            </ul>
+          </header>
+
+          <ol class="case-steps">
+            <li class="case-step">
+              <p class="case-step-label"><span>01</span>문제 / 환경</p>
+              <p class="case-step-text">《월아한마당》 밴드부 〈사랑하긴 했었나요〉·〈넌 내게 반했어〉 등 무대 영상 음원과 별도 녹음한 오버더빙 보컬은 선명해서 반주 위에 붕 뜨기 쉽고, 폰 스피커로 들으면 스네어 피크와 음압 편차가 크게 들렸습니다.</p>
+            </li>
+            <li class="case-step">
+              <p class="case-step-label"><span>02</span>판단 근거</p>
+              <p class="case-step-text">공간계(리버브·딜레이)를 채널에 직접 얹으면 나중에 수정하기 어렵고, 마스터 리미터를 과하게 누르면 드럼 타격감이 죽습니다. 보컬은 정리 → 음정 → 다이내믹 → 디에서 → 톤 순서로 쌓고, 공간계는 Send 트랙으로 분리하며, 마스터는 True Peak 상한만 지키고 음압은 별도로 맞추는 쪽이 수정에 유리합니다.</p>
+            </li>
+            <li class="case-step case-step-action">
+              <p class="case-step-label"><span>03</span>실제 조치</p>
+              <ul class="case-actions">
+                <li><strong>ReaGate → ReaTune(Attack 45~60 ms) → ReaEQ(HPF 90 Hz, 280 Hz −2.5 dB) → ReaComp(3:1~4:1, GR −4~−6 dB) → ReaXcomp(6~8 kHz 디에서) → Saturation</strong> 순서로 정리</li>
+                <li>공간계는 <strong>Send(Dry −inf / Wet)</strong> 트랙으로 분리 — ReaVerbate / ReaDelay</li>
+                <li>마스터는 <strong>ReaLimit Ceiling −1.0 dBTP · True Peak ON</strong>으로 유튜브·스트리밍 기준 음압(−14~−11 LUFS 범위) 확보</li>
+              </ul>
+              <dl class="case-specs">
+                <div><dt>CEILING</dt><dd>−1.0 dBTP · True Peak ON</dd></div>
+                <div><dt>LOUDNESS</dt><dd>−14 ~ −11 LUFS</dd></div>
+                <div><dt>FX SEND</dt><dd>Dry −inf · Wet (ReaVerbate / ReaDelay)</dd></div>
+              </dl>
+            </li>
+            <li class="case-step">
+              <p class="case-step-label"><span>04</span>결과 / 배운 점</p>
+              <p class="case-step-text">보컬을 다시 손봐도 공간계 트랙을 건드리지 않는 수정 유연성과, 폰 스피커에서도 무너지지 않는 모바일 재생 호환성을 동시에 확보했습니다.</p>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 SIGNAL FLOW ================= -->
   <section class="section" id="signal-flow" aria-labelledby="flow-title">
     <div class="wrap">
       <header class="section-head">
-        <p class="section-index">02 / SIGNAL FLOW</p>
+        <p class="section-index">03 / SIGNAL FLOW</p>
         <h2 id="flow-title">X32 Live Signal Flow</h2>
-        <p class="section-desc">하나의 입력을 현장 FOH와 유튜브 송출로 나눠 보내는 구조. 노드를 누르거나 마우스를 올리면 각 단계의 실무 메모가 표시됩니다.</p>
+        <p class="section-desc desc-screen">하나의 입력을 현장 FOH와 유튜브 송출로 나눠 보내는 구조. 노드를 누르거나 마우스를 올리면 각 단계의 실무 메모가 표시됩니다.</p>
+        <p class="section-desc desc-print">하나의 입력을 현장 FOH와 유튜브 송출로 나눠 보내는 구조를 단계별로 정리한 요약.</p>
       </header>
 
       <div class="flow-panel">
@@ -304,14 +465,68 @@
 
         <div class="flow-memo" id="flowMemo" aria-live="polite"></div>
       </div>
+
+      <!-- 인쇄 / PDF 전용 시그널 플로우 요약 (화면에서는 숨김) -->
+      <div class="flow-print" aria-hidden="true">
+        <ol class="fp-list">
+          <li>
+            <span class="fp-no">01</span>
+            <div class="fp-body">
+              <p class="fp-route">INPUT — Stage Inputs</p>
+              <p class="fp-desc">보컬·밴드 악기·무대 마이크를 X32 채널로 직접 받습니다. 무선마이크는 아날로그 믹서 대신 X32 빈 채널(예: Ch 15·16)에 직결해 루프와 게인 단계를 줄입니다.</p>
+            </div>
+            <span class="fp-spec">PATCH · X32 Local Input</span>
+          </li>
+          <li>
+            <span class="fp-no">02</span>
+            <div class="fp-body">
+              <p class="fp-route">X32 · CHANNEL STRIP — Gain · EQ · Dynamics</p>
+              <p class="fp-desc">채널별 게인·EQ·다이내믹스를 정리한 뒤 Main LR과 Mix Bus 9·10으로 동시에 보냅니다.</p>
+            </div>
+            <span class="fp-spec">GAIN Input Preamp · EQ Per Channel · DYNAMICS Gate · Comp</span>
+          </li>
+          <li>
+            <span class="fp-no">03</span>
+            <div class="fp-body">
+              <p class="fp-route">SIDECHAIN — Backing Vox Ducker (Key ← Lead Vocal)</p>
+              <p class="fp-desc">백보컬 서브그룹을 리드 보컬로 키잉하는 사이드체인 더커. 전대역 볼륨을 누르는 방식이라 Range를 작게 두고 키 HPF로 악기 블리드를 막습니다.</p>
+            </div>
+            <span class="fp-spec">RANGE 1.5–2 dB · HOLD 0–5 ms · RELEASE ≈180 ms · KEY HPF ≈300 Hz</span>
+          </li>
+          <li>
+            <span class="fp-no">04</span>
+            <div class="fp-body">
+              <p class="fp-route">OUT · MAIN LR — FOH PA</p>
+              <p class="fp-desc">현장 메인 스피커로 나가는 메인 버스. 스테이지 모니터는 Mix Bus 1·2 → Out 1·2, 객석 뒤 벽 스피커는 Matrix 1·2(빈 XLR 단자, Delay)로 따로 뺍니다.</p>
+            </div>
+            <span class="fp-spec">MAIN Main LR · MONITOR Mix Bus 1·2 → Out 1·2 · WALL Matrix 1·2 · Delay</span>
+          </li>
+          <li>
+            <span class="fp-no">05</span>
+            <div class="fp-body">
+              <p class="fp-route">OUT · MIX BUS 9·10 — Broadcast Mix</p>
+              <p class="fp-desc">유튜브 송출 전용 스테레오 페어. 현장 소리를 복사하지 않고 이 버스에서 밸런스와 음압을 한 번 더 잡습니다. 프로듀서 XLR 출력은 Out 1~8뿐이라 9·10은 USB 카드로 전달합니다.</p>
+            </div>
+            <span class="fp-spec">PAIR 9 · 10 (Stereo) · USE YouTube 송출 · ROUTE USB Card → PC</span>
+          </li>
+          <li>
+            <span class="fp-no">06</span>
+            <div class="fp-body">
+              <p class="fp-route">USB · OBS — Stream Output</p>
+              <p class="fp-desc">X-USB 카드(32 IN / 32 OUT)로 들어온 송출 버스를 OBS에서 유튜브 라이브로 내보냅니다.</p>
+            </div>
+            <span class="fp-spec">LINK X-USB (32×32) · SOFTWARE OBS Studio · TARGET YouTube Live</span>
+          </li>
+        </ol>
+      </div>
     </div>
   </section>
 
-  <!-- ================= 03 WORKFLOW ================= -->
+  <!-- ================= 04 WORKFLOW ================= -->
   <section class="section" id="workflow" aria-labelledby="workflow-title">
     <div class="wrap">
       <header class="section-head">
-        <p class="section-index">03 / MIXING WORKFLOW</p>
+        <p class="section-index">04 / MIXING WORKFLOW</p>
         <h2 id="workflow-title">REAPER Vocal &amp; Master Chain</h2>
         <p class="section-desc">라이브 밴드 무대의 보컬을 다듬을 때 실제로 쓰는 리퍼 기본 플러그인 체인. 앞단 정리부터 공간계, 마스터 리미터까지 순서대로 거칩니다.</p>
       </header>
@@ -367,7 +582,7 @@
         </li>
       </ol>
 
-      <p class="chain-note">공간계는 Send 트랙(Dry −inf / Wet)으로 분리해 보컬을 고칠 때마다 리버브·딜레이를 다시 붙이지 않습니다. 마스터는 <strong>ReaLimit −1.0 dBTP</strong>를 상한으로 걸고, 스트리밍 기준 <strong>−14~−12 LUFS</strong>에 맞춥니다.</p>
+      <p class="chain-note">공간계는 Send 트랙(Dry −inf / Wet)으로 분리해 보컬을 고칠 때마다 리버브·딜레이를 다시 붙이지 않습니다. 마스터는 <strong>ReaLimit −1.0 dBTP</strong>를 상한으로 걸고, 스트리밍 기준 <strong>−14~−11 LUFS</strong> 범위에 맞춥니다.</p>
 
       <!-- BEFORE / AFTER A/B -->
       <div class="ab-panel" id="abPanel" aria-labelledby="ab-title">
@@ -419,11 +634,11 @@
     </div>
   </section>
 
-  <!-- ================= 04 TOOLS ================= -->
+  <!-- ================= 05 TOOLS ================= -->
   <section class="section" id="tools" aria-labelledby="tools-title">
     <div class="wrap">
       <header class="section-head">
-        <p class="section-index">04 / GEAR &amp; TOOLS</p>
+        <p class="section-index">05 / GEAR &amp; TOOLS</p>
         <h2 id="tools-title">장비와 도구</h2>
         <p class="section-desc">현장 운용부터 믹싱, 영상 편집, 송출, 웹 제작까지 실제로 쓰는 장비와 소프트웨어.</p>
       </header>
@@ -468,11 +683,11 @@
     </div>
   </section>
 
-  <!-- ================= 05 CONTACT ================= -->
+  <!-- ================= 06 CONTACT ================= -->
   <section class="section section-contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
       <header class="section-head">
-        <p class="section-index">05 / CONTACT</p>
+        <p class="section-index">06 / CONTACT</p>
         <h2 id="contact-title">연락처</h2>
         <p class="section-desc">믹싱·라이브 오퍼레이션 관련 문의를 받을 채널입니다. 연락처가 준비되면 이 자리에 추가됩니다.</p>
       </header>

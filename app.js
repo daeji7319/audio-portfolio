@@ -4,6 +4,7 @@
    2) Pink noise EQ demo (Web Audio)
    3) Before / After A/B player
    4) Nav scrollspy
+   5) Print / Save PDF buttons
    ========================================================= */
 (function () {
   'use strict';
@@ -668,6 +669,7 @@
   /* ---------------------------------------------------------
      4) NAV SCROLLSPY
      --------------------------------------------------------- */
+  // (scrollspy picks up every .site-nav link, #cases included)
   (function initSpy() {
     var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
     if (!navLinks.length) return;
@@ -700,6 +702,18 @@
     }, { passive: true });
     window.addEventListener('resize', updateSpy);
     updateSpy();
+  })();
+
+  /* ---------------------------------------------------------
+     5) PRINT / SAVE PDF
+     --------------------------------------------------------- */
+  (function initPrint() {
+    var btns = document.querySelectorAll('[data-print]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        window.print();
+      });
+    }
   })();
 
 })();
