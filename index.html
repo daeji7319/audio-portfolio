@@ -612,6 +612,46 @@
           <p class="ab-admin-hint">.mp3 / .wav 공개 직링크를 넣고 저장하면 방문자 화면의 A/B 플레이어에 자동으로 연결됩니다. 비워두면 방문자가 직접 파일을 고르는 빈 플레이어로 표시됩니다.</p>
         </div>
 
+        <!-- 실제 연결된 A/B 트랙 정보 -->
+        <div class="ab-track" id="abTrack" aria-label="A/B 트랙 정보">
+          <div class="ab-track-head">
+            <p class="ab-track-kicker">TRACK · MIX &amp; MASTER</p>
+            <p class="ab-track-title">EYESHALFSHUT — ASPARTAME (LEWITT Remix Challenge)</p>
+            <p class="ab-track-source">Multitrack: LEWITT × EYESHALFSHUT — "ASPARTAME" (recorded with LCT 540 S) · 비상업 포트폴리오 공개 허용</p>
+          </div>
+
+          <div class="ab-spec-grid">
+            <div class="ab-spec-card">
+              <p class="ab-spec-head"><span class="ab-spec-key">A</span>Before · 원본 (Raw)</p>
+              <dl class="ab-spec-rows">
+                <div><dt>Integrated</dt><dd>-15.6 LUFS</dd></div>
+                <div><dt>LRA</dt><dd>6.1 LU</dd></div>
+                <div><dt>Peak</dt><dd>-1.99 dBFS</dd></div>
+              </dl>
+            </div>
+            <div class="ab-spec-card">
+              <p class="ab-spec-head"><span class="ab-spec-key">B</span>After · 믹싱·마스터 (Master)</p>
+              <dl class="ab-spec-rows">
+                <div><dt>Integrated</dt><dd>-10.8 LUFS</dd></div>
+                <div><dt>LRA</dt><dd>6.5 LU</dd></div>
+                <div class="is-wide"><dt>Tone</dt><dd>Low-Mid -1.5 dB / Presence +1.0 dB / Air +1.2 dB</dd></div>
+              </dl>
+              <p class="ab-spec-note">톤 밸런스 수치는 원본 대비 RMS 정규화 기준</p>
+            </div>
+          </div>
+
+          <div class="ab-chain">
+            <p class="ab-chain-title">WORK · REAPER v7.78</p>
+            <ol class="ab-chain-list">
+              <li>정적 밸런스</li>
+              <li>서브트랙티브 HPF <span>ReaEQ</span></li>
+              <li><span>Kick→Dirty Bass</span> 사이드체인 더킹 <span>ReaComp · Aux 3/4</span></li>
+              <li>보컬 컴프 · <span>ReaVerbate</span> · <span>ReaDelay</span> 센드</li>
+              <li>마스터 버스 <span>ReaEQ → ReaComp → ReaLimit</span></li>
+            </ol>
+          </div>
+        </div>
+
         <div class="ab-deck">
           <button type="button" class="ab-play" id="abPlay" aria-label="재생" disabled>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path id="abPlayIcon" d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>

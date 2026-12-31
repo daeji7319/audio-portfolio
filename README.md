@@ -2,7 +2,7 @@
 
 Live FOH · Broadcast Audio · Mixing & Mastering 포트폴리오 (정적 웹사이트, GitHub Pages).
 
-- 구성: `index.html`, `styles.css`, `app.js`, `data.json`, `media/tracks.js`, `favicon.svg`
+- 구성: `index.html`, `styles.css`, `app.js`, `data.json`, `media/tracks.js`, `media/aspartame-before-raw.mp3`, `media/aspartame-after-master.mp3`, `favicon.svg`
 
 ## 섹션
 
@@ -43,6 +43,14 @@ Live FOH · Broadcast Audio · Mixing & Mastering 포트폴리오 (정적 웹사
 히어로 영역과 Case Studies 섹션 헤더의 `인쇄 / PDF 저장` 버튼(`window.print()`)과 관리자 바의 인쇄 버튼은 A4 세로 기준 인쇄 레이아웃(`@media print`)으로 출력합니다. 오디오 데모·파일 선택기·버튼·관리자 UI는 인쇄에서 자동으로 숨겨지고, 시그널 플로우는 인쇄 전용 요약 표로 출력됩니다.
 
 ## Before / After 음원 연결
+
+### 현재 연결된 A/B 트랙
+
+- 곡명: `EYESHALFSHUT — ASPARTAME (LEWITT Remix Challenge)`
+- 출처/라이선스: `Multitrack: LEWITT × EYESHALFSHUT — "ASPARTAME" (recorded with LCT 540 S) · 비상업 포트폴리오 공개 허용`
+- A 원본(Raw): `media/aspartame-before-raw.mp3` — 44.1 kHz / 24-bit WAV를 256 kbps 스테레오 MP3로 변환 (볼륨·톤 보정 없음)
+- B 마스터(Master): `media/aspartame-after-master.mp3` — REAPER v7.78 믹싱·마스터링 렌더를 256 kbps 스테레오 MP3로 변환
+- 실측 스펙과 작업 체인은 `index.html`의 `#abTrack` 블록에 표기합니다. 트랙을 바꾸면 `media/tracks.js`, `data.json`의 `ab`, `#abTrack` 블록을 함께 수정하세요.
 
 1. 관리자 편집 모드의 `BEFORE / AFTER 음원 공개 직링크`에 A(원본)·B(마스터) URL을 넣고 `저장`합니다. (예: `https://.../before.mp3`, `media/before.mp3`) 또는 `data.json`의 `ab.before` / `ab.after`를 직접 적습니다.
 2. 기존 방식(`media/tracks.js`의 `window.AB_TRACKS`)도 `data.json`의 A/B URL이 비어 있을 때 대체값으로 계속 동작합니다.

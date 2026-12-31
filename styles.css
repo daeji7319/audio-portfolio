@@ -1032,6 +1032,113 @@ input[type=range].ab-seek[disabled]{opacity:.4;cursor:not-allowed}
   color:var(--muted);
 }
 
+/* ---------- A/B track info ---------- */
+.ab-track{
+  margin-top:20px;
+  padding-top:18px;
+  border-top:1px solid var(--line-soft);
+}
+.ab-track-head{display:flex;flex-direction:column;gap:5px}
+.ab-track-kicker{
+  font-family:var(--mono);
+  font-size:9.5px;letter-spacing:.18em;
+  color:var(--amber);
+}
+.ab-track-title{
+  font-size:clamp(1.02rem,1.6vw,1.18rem);
+  font-weight:700;letter-spacing:-.01em;line-height:1.35;
+  color:var(--ink);
+}
+.ab-track-source{
+  font-size:12px;line-height:1.65;
+  color:var(--muted);
+  overflow-wrap:anywhere;
+}
+.ab-spec-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-top:14px;
+}
+.ab-spec-card{
+  border:1px solid var(--line-soft);
+  border-radius:2px;
+  background:#0c0e11;
+  padding:12px 14px;
+  min-width:0;
+}
+.ab-spec-head{
+  display:flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:650;
+  color:var(--ink);
+  margin-bottom:9px;
+}
+.ab-spec-key{
+  flex:none;
+  width:20px;height:20px;
+  display:grid;place-items:center;
+  font-family:var(--mono);font-size:10px;font-weight:700;
+  border-radius:2px;
+  background:var(--amber);color:#0b0c0e;
+}
+.ab-spec-rows{display:grid;gap:5px}
+.ab-spec-rows > div{
+  display:grid;
+  grid-template-columns:76px minmax(0,1fr);
+  gap:8px;align-items:baseline;
+}
+.ab-spec-rows dt{
+  font-family:var(--mono);
+  font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted-2);
+}
+.ab-spec-rows dd{
+  font-family:var(--mono);
+  font-size:11.5px;line-height:1.55;
+  color:var(--ink-2);
+  font-variant-numeric:tabular-nums;
+  overflow-wrap:anywhere;
+}
+.ab-spec-rows .is-wide dd{font-size:11px}
+.ab-spec-note{
+  margin-top:7px;
+  font-size:11px;line-height:1.55;
+  color:var(--muted-2);
+}
+.ab-chain{
+  margin-top:12px;
+  border:1px solid var(--line-soft);
+  border-radius:2px;
+  background:#0c0e11;
+  padding:12px 14px;
+}
+.ab-chain-title{
+  font-family:var(--mono);
+  font-size:9.5px;letter-spacing:.16em;
+  color:var(--amber);
+  margin-bottom:9px;
+}
+.ab-chain-list{
+  list-style:none;
+  display:flex;flex-wrap:wrap;align-items:baseline;
+  gap:6px 0;
+  font-size:12px;line-height:1.55;
+  color:var(--ink-2);
+}
+.ab-chain-list li{display:inline}
+.ab-chain-list li + li::before{
+  content:"→";
+  margin:0 7px 0 3px;
+  font-family:var(--mono);font-size:11px;
+  color:var(--muted-2);
+}
+.ab-chain-list span{
+  font-family:var(--mono);
+  font-size:10.5px;
+  color:var(--muted);
+  white-space:nowrap;
+}
+
 /* =========================================================
    05 TOOLS (gear table)
    ========================================================= */
@@ -1161,6 +1268,10 @@ input[type=range].ab-seek[disabled]{opacity:.4;cursor:not-allowed}
   .work-head{flex-direction:column;gap:16px}
   .tag-list{justify-content:flex-start;max-width:none}
   .ab-slots{grid-template-columns:minmax(0,1fr)}
+  .ab-spec-grid{grid-template-columns:minmax(0,1fr)}
+  .ab-chain-list{flex-direction:column;align-items:flex-start;gap:5px}
+  .ab-chain-list li{display:block;padding-left:15px;text-indent:-15px}
+  .ab-chain-list li + li::before{margin:0 6px 0 0}
   .contact-grid{grid-template-columns:minmax(0,1fr)}
 }
 
