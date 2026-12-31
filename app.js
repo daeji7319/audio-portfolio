@@ -424,6 +424,9 @@
       errorMsg: ''
     };
 
+    // 현재 플레이어에 연결된 A/B 경로 (data.json 과 tracks.js 가 같은 트랙을 가리킬 때 중복 로드를 막는다)
+    var loaded = { before: '', after: '' };
+
     var PLAY_D = 'M8 5.5v13l11-6.5z';
     var PAUSE_D = 'M7 5h3.6v14H7zM13.4 5H17v14h-3.6z';
 
@@ -581,6 +584,11 @@
     // Public hook used by the content/admin module to apply data.json's A/B URLs
     window.PortfolioAB = {
       setTracks: function (before, after) {
+        var b = typeof before === 'string' ? before.trim() : '';
+        var a = typeof after === 'string' ? after.trim() : '';
+        if (b === loaded.before && a === loaded.after) return; // 이미 같은 트랙이 연결되어 있으면 그대로 유지
+        loaded.before = b;
+        loaded.after = a;
         ['A', 'B'].forEach(function (k) {
           if (state[k].audio) { try { state[k].audio.pause(); } catch (err) {} }
         });
@@ -588,8 +596,6 @@
         state.errorMsg = '';
         clearSlot('A');
         clearSlot('B');
-        var b = typeof before === 'string' ? before.trim() : '';
-        var a = typeof after === 'string' ? after.trim() : '';
         if (b) loadRemote('A', b);
         if (a) loadRemote('B', a);
         refresh();
@@ -687,8 +693,8 @@
     });
 
     var cfg = (window.AB_TRACKS && typeof window.AB_TRACKS === 'object') ? window.AB_TRACKS : {};
-    if (typeof cfg.before === 'string' && cfg.before) loadRemote('A', cfg.before);
-    if (typeof cfg.after === 'string' && cfg.after) loadRemote('B', cfg.after);
+    if (typeof cfg.before === 'string' && cfg.before.trim()) { loaded.before = cfg.before.trim(); loadRemote('A', loaded.before); }
+    if (typeof cfg.after === 'string' && cfg.after.trim()) { loaded.after = cfg.after.trim(); loadRemote('B', loaded.after); }
 
     refresh();
   })();
