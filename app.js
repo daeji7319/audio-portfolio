@@ -906,6 +906,205 @@
           result: '보컬을 다시 손봐도 공간계 트랙을 건드리지 않는 수정 유연성과, 폰 스피커에서도 무너지지 않는 모바일 재생 호환성을 동시에 확보했습니다.'
         }
       ],
+      videos: [
+        {
+          "cat": "band",
+          "kicker": "LIVE BAND · 2026 월아한마당",
+          "title": "밴드부 인트로 — 〈사랑하긴 했었나요〉",
+          "artist": "잔나비",
+          "roles": [
+            "Multicam",
+            "Audio Mix",
+            "Thumbnail"
+          ],
+          "desc": "2026 《월아한마당》 밴드부 ‘인트로’ 무대. 카메라 4대(캠코더 3대 + 카메라 1대)로 찍은 4K 원본을 프리미어 프로에서 멀티캠 편집하고, X32 믹서 음원에 REAPER 보컬 체인·마스터링을 적용했습니다. 무대 캡처 3장으로 유튜브 썸네일을 만들고 설명란 크레딧까지 정리했습니다.",
+          "specs": [
+            {
+              "k": "CAMERA",
+              "v": "4 CAMS · 4K"
+            },
+            {
+              "k": "AUDIO",
+              "v": "X32 → REAPER"
+            },
+            {
+              "k": "EDIT",
+              "v": "Premiere Pro"
+            },
+            {
+              "k": "THUMBNAIL",
+              "v": "1280×720"
+            }
+          ],
+          "thumb": "assets/video/band-saranghagin.jpg",
+          "url": "https://youtu.be/jlkpCuE3ZVU",
+          "linkLabel": "YouTube에서 보기"
+        },
+        {
+          "cat": "band",
+          "kicker": "LIVE BAND · 2026 월아한마당",
+          "title": "밴드부 인트로 — 〈넌 내게 반했어〉",
+          "artist": "노브레인",
+          "roles": [
+            "Multicam",
+            "Audio Mix",
+            "Caption",
+            "Thumbnail"
+          ],
+          "desc": "100GB가 넘는 4K 원본을 V1·V2 파형으로 수동 싱크해 편집하고, 흔들린 구간만 소스 시퀀스에서 안정화했습니다. TV 오버스캔에 맞춰 캡컷 자막 좌표를 보정하고 REAPER로 보컬·마스터를 마무리한 뒤, 유튜브 썸네일 2종과 인스타 릴스용 9:16 커버 2종을 제작했습니다.",
+          "specs": [
+            {
+              "k": "CAMERA",
+              "v": "4 CAMS · 4K"
+            },
+            {
+              "k": "EDIT",
+              "v": "Premiere Pro · CapCut"
+            },
+            {
+              "k": "AUDIO",
+              "v": "X32 → REAPER"
+            },
+            {
+              "k": "EXTRA",
+              "v": "Reels 9:16 Cover"
+            }
+          ],
+          "thumb": "assets/video/band-nonnaegae.jpg",
+          "url": "https://youtu.be/ybqtLrj-CHE",
+          "linkLabel": "YouTube에서 보기"
+        },
+        {
+          "cat": "dance",
+          "kicker": "DANCE STAGE · 2026 월아한마당",
+          "title": "댄스부 VAMOS — 〈NEON〉",
+          "artist": "A2O LITE",
+          "roles": [
+            "Stage Edit",
+            "Thumbnail"
+          ],
+          "desc": "《월아한마당》 댄스부 VAMOS의 〈NEON〉 무대 영상을 편집했습니다. 흰 의상 2인 컷 무대 캡처를 기준으로 양옆 검은 테두리와 앞쪽 스피커를 정리하고, 네온 블루 조명에 맞춰 1280×720 썸네일을 제작했습니다.",
+          "specs": [
+            {
+              "k": "SONG",
+              "v": "A2O LITE — NEON"
+            },
+            {
+              "k": "ROLE",
+              "v": "Stage Edit · Thumbnail"
+            },
+            {
+              "k": "FORMAT",
+              "v": "1280×720"
+            },
+            {
+              "k": "STYLE",
+              "v": "Neon Blue · Modern"
+            }
+          ],
+          "thumb": "assets/video/vamos-neon.jpg",
+          "url": "",
+          "linkLabel": ""
+        },
+        {
+          "cat": "dance",
+          "kicker": "DANCE STAGE · 2026 월아한마당",
+          "title": "댄스부 VAMOS — 〈체포하겠어〉",
+          "artist": "ILLIT",
+          "roles": [
+            "Stage Edit",
+            "Thumbnail"
+          ],
+          "desc": "VAMOS 무대 영상 2편 중 〈체포하겠어〉. 4명 전원의 표정이 가장 선명한 컷을 골라 인물 뒤에 큰 타이틀을 배치한 1280×720 썸네일을 제작하고, 〈NEON〉과 같은 모던 시리즈 톤으로 통일했습니다.",
+          "specs": [
+            {
+              "k": "SONG",
+              "v": "ILLIT — 체포하겠어"
+            },
+            {
+              "k": "ROLE",
+              "v": "Stage Edit · Thumbnail"
+            },
+            {
+              "k": "FORMAT",
+              "v": "1280×720"
+            },
+            {
+              "k": "STYLE",
+              "v": "Tilted Title · Modern"
+            }
+          ],
+          "thumb": "assets/video/vamos-arrest.jpg",
+          "url": "",
+          "linkLabel": ""
+        },
+        {
+          "cat": "trailer",
+          "kicker": "FESTIVAL TRAILER · 2026 월아한마당",
+          "title": "축제 패러디 예고편 《축제와 사는 남자》",
+          "artist": "2026 월아한마당",
+          "roles": [
+            "Ending Edit",
+            "Teaser Edit",
+            "Sound Design"
+          ],
+          "desc": "83.6초 원본의 9초 검은 공백을 1.13초 블랙 비트로 줄이고, 타이틀에 슬로우 푸시인·비네트·서브 드롭(68→36 Hz)을 넣어 75.5초 엔딩 편집본을 완성했습니다. 스포가 되는 대사와 날짜를 덜어낸 17.15초 인스타 릴스 티저(1080×1920)도 따로 제작했습니다.",
+          "specs": [
+            {
+              "k": "RUNTIME",
+              "v": "75.5s · 17.15s"
+            },
+            {
+              "k": "FORMAT",
+              "v": "1280×720 · 1080×1920"
+            },
+            {
+              "k": "EDIT",
+              "v": "Black beat 1.13s"
+            },
+            {
+              "k": "SOUND",
+              "v": "Sub drop 68→36 Hz"
+            }
+          ],
+          "thumb": "assets/video/festival-trailer.jpg",
+          "url": "https://youtu.be/AJVnep513pE",
+          "linkLabel": "YouTube에서 보기"
+        },
+        {
+          "cat": "branding",
+          "kicker": "CLUB BRANDING · INSTAGRAM",
+          "title": "방송부 @jinyang_jbbs 인스타그램 3분할 배너",
+          "artist": "",
+          "roles": [
+            "Branding",
+            "Graphic Edit",
+            "Photo Edit"
+          ],
+          "desc": "방송부 인스타그램 메인용 3분할 배너. 카메라·모니터 등 장비 사진을 흑백 누끼로 합성하고, 최신 글이 왼쪽에 붙는 인스타그램 그리드 특성에 맞춰 오른쪽(S) → 가운데(B) → 왼쪽(J) 순서로 올리면 J·B·S가 한 줄로 이어지게 설계한 1080×1440 3장 세트입니다.",
+          "specs": [
+            {
+              "k": "FORMAT",
+              "v": "3 × 1080×1440 (4:5)"
+            },
+            {
+              "k": "UPLOAD",
+              "v": "S → B → J (R → L)"
+            },
+            {
+              "k": "STYLE",
+              "v": "Monochrome · Editorial"
+            },
+            {
+              "k": "USE",
+              "v": "Instagram Main Grid"
+            }
+          ],
+          "thumb": "assets/video/jbbs-branding.jpg",
+          "url": "",
+          "linkLabel": ""
+        }
+      ],
       ab: { before: '', after: '' },
       contact: { email: '', instagram: '', name: '' }
     };
@@ -1069,6 +1268,21 @@
           tools: Array.isArray(w.tools) ? w.tools.map(function (t) { t = t || {}; return { label: String(t.label || ''), title: String(t.title || ''), desc: String(t.desc || ''), list: Array.isArray(t.list) ? t.list.map(String) : [], url: String(t.url || ''), eqDemo: !!t.eqDemo }; }) : []
         };
       });
+      d.videos = Array.isArray(d.videos) ? d.videos.map(function (v) {
+        v = v || {};
+        return {
+          cat: (v.cat === 'band' || v.cat === 'dance' || v.cat === 'trailer' || v.cat === 'branding') ? v.cat : 'band',
+          kicker: String(v.kicker || ''),
+          title: String(v.title || ''),
+          artist: String(v.artist || ''),
+          roles: Array.isArray(v.roles) ? v.roles.map(String) : [],
+          desc: String(v.desc || ''),
+          specs: Array.isArray(v.specs) ? v.specs.map(function (m) { m = m || {}; return { k: String(m.k || ''), v: String(m.v || '') }; }) : [],
+          thumb: String(v.thumb || ''),
+          url: String(v.url || ''),
+          linkLabel: String(v.linkLabel || '')
+        };
+      }) : clone(DEFAULT_DATA.videos);
       d.cases = d.cases.map(function (c) {
         c = c || {};
         return {
@@ -1153,6 +1367,67 @@
         '</div>' +
       '</' + tag + '>';
     }
+
+    /* ---------- 02 VIDEO PRODUCTION (video works) ---------- */
+    var VIDEO_CATS = [
+      { key: 'all', label: '전체' },
+      { key: 'band', label: '라이브 밴드' },
+      { key: 'dance', label: '댄스부' },
+      { key: 'trailer', label: '예고편' },
+      { key: 'branding', label: '브랜딩' }
+    ];
+    var activeVFilter = 'all';
+
+    function videoSectionCardHtml(v) {
+      var url = safeUrl(v.url);
+      var thumb = safeUrl(v.thumb) || ytThumb(v.url);
+      var alt = (v.title || '영상 작업물') + ' 썸네일';
+      var img = thumb
+        ? '<img src="' + esc(thumb) + '" width="1280" height="720" alt="' + esc(alt) + '" loading="lazy" decoding="async">'
+        : '';
+      var play = '<span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>';
+      var thumbHtml = url
+        ? '<a class="vthumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc((v.title || '영상') + ' 보기') + '">' + img + play + '</a>'
+        : '<div class="vthumb">' + img + '</div>';
+      var roles = (v.roles || []).filter(function (r) { return String(r).trim(); }).map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('');
+      var specs = (v.specs || []).filter(function (s) { return s && (s.k || s.v); }).map(function (s) {
+        return '<div><dt>' + esc(s.k) + '</dt><dd>' + esc(s.v) + '</dd></div>';
+      }).join('');
+      var title = esc(v.title || '') + (v.artist ? '<span>' + esc(v.artist) + '</span>' : '');
+      var link = url
+        ? '<div class="vfoot"><a class="vlink" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(v.linkLabel || '영상 보기') + ' <span aria-hidden="true">↗</span></a></div>'
+        : '';
+      return '<article class="vcard" data-cat="' + esc(v.cat || '') + '">' +
+        thumbHtml +
+        '<div class="vbody">' +
+          (v.kicker ? '<p class="vkicker">' + esc(v.kicker) + '</p>' : '') +
+          '<h3 class="vtitle">' + title + '</h3>' +
+          (roles ? '<ul class="vroles" aria-label="역할">' + roles + '</ul>' : '') +
+          (v.desc ? '<p class="vdesc">' + esc(v.desc) + '</p>' : '') +
+          (specs ? '<dl class="vspecs">' + specs + '</dl>' : '') +
+          link +
+        '</div>' +
+      '</article>';
+    }
+    function videoFilterBarHtml(items) {
+      return VIDEO_CATS.map(function (c) {
+        var n = c.key === 'all' ? items.length : items.filter(function (v) { return v.cat === c.key; }).length;
+        var on = activeVFilter === c.key;
+        return '<button type="button" class="vfilter' + (on ? ' is-active' : '') + '" data-vfilter="' + c.key + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+          esc(c.label) + '<span class="vfilter-n">' + n + '</span></button>';
+      }).join('');
+    }
+    function renderVideoView(d) {
+      var items = d.videos || [];
+      if (activeVFilter !== 'all' && !items.some(function (v) { return v.cat === activeVFilter; })) activeVFilter = 'all';
+      var bar = document.getElementById('videoFilters');
+      if (bar) { bar.innerHTML = videoFilterBarHtml(items); bar.hidden = false; }
+      var list = document.getElementById('videosList');
+      if (!list) return;
+      var shown = activeVFilter === 'all' ? items : items.filter(function (v) { return v.cat === activeVFilter; });
+      list.innerHTML = shown.map(videoSectionCardHtml).join('') || '<p class="vempty">이 분류에 등록된 영상 작업물이 아직 없습니다.</p>';
+    }
+
     function toolCardHtml(t) {
       var inner = '<p class="tool-label">' + esc(t.label) + '</p>' +
         '<h4>' + esc(t.title) + '</h4>' +
@@ -1279,6 +1554,7 @@
         works.innerHTML = (d.works || []).map(workViewHtml).join('');
         attachEqDemo(works);
       }
+      renderVideoView(d);
       var cases = document.getElementById('casesList');
       if (cases) cases.innerHTML = (d.cases || []).map(caseViewHtml).join('');
       var casesDesc = document.getElementById('casesDesc');
@@ -1359,6 +1635,38 @@
       '</article>';
     }
 
+    function videoEditHtml(v, i, total) {
+      var catOpts = VIDEO_CATS.filter(function (c) { return c.key !== 'all'; }).map(function (c) {
+        return '<option value="' + c.key + '"' + (v.cat === c.key ? ' selected' : '') + '>' + esc(c.label) + '</option>';
+      }).join('');
+      return '<article class="ed-card" data-vidx="' + i + '">' +
+        '<div class="ed-card-head">' +
+          '<span class="ed-card-no">VIDEO ' + pad2(i + 1) + '</span>' +
+          '<div class="ed-card-tools">' +
+            '<button type="button" class="abtn abtn-xs" data-admin-action="vid-up" data-idx="' + i + '"' + (i === 0 ? ' disabled' : '') + '>↑</button>' +
+            '<button type="button" class="abtn abtn-xs" data-admin-action="vid-down" data-idx="' + i + '"' + (i === total - 1 ? ' disabled' : '') + '>↓</button>' +
+            '<button type="button" class="abtn abtn-xs abtn-danger" data-admin-action="vid-del" data-idx="' + i + '">삭제</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="ed-grid-2">' +
+          '<label class="ed-field"><span>분류 (필터)</span><select class="ed-input" data-bind="videos.' + i + '.cat">' + catOpts + '</select></label>' +
+          '<label class="ed-field"><span>분류 라벨 (KICKER)</span><input class="ed-input ed-mono" data-bind="videos.' + i + '.kicker" value="' + esc(v.kicker) + '"></label>' +
+        '</div>' +
+        '<div class="ed-grid-2">' +
+          '<label class="ed-field"><span>제목</span><input class="ed-input" data-bind="videos.' + i + '.title" value="' + esc(v.title) + '"></label>' +
+          '<label class="ed-field"><span>아티스트 · 부제 (선택)</span><input class="ed-input" data-bind="videos.' + i + '.artist" value="' + esc(v.artist) + '"></label>' +
+        '</div>' +
+        '<label class="ed-field"><span>역할 배지 (쉼표로 구분)</span><input class="ed-input" data-bind="videos.' + i + '.roles" data-type="csv" value="' + esc((v.roles || []).join(', ')) + '"></label>' +
+        '<label class="ed-field"><span>설명</span><textarea class="ed-textarea" data-bind="videos.' + i + '.desc" rows="3">' + esc(v.desc) + '</textarea></label>' +
+        '<label class="ed-field"><span>실무 스펙 (한 줄에 하나 · 형식: KEY | VALUE)</span><textarea class="ed-textarea ed-mono" data-bind="videos.' + i + '.specs" data-type="kv" rows="4">' + esc(kvText(v.specs)) + '</textarea></label>' +
+        '<div class="ed-grid-2">' +
+          '<label class="ed-field"><span>썸네일 경로 또는 URL</span><input class="ed-input ed-mono" data-bind="videos.' + i + '.thumb" value="' + esc(v.thumb) + '" placeholder="assets/video/... 또는 https://..."></label>' +
+          '<label class="ed-field"><span>영상 링크 URL (비워두면 이미지 카드)</span><input class="ed-input ed-mono" data-bind="videos.' + i + '.url" value="' + esc(v.url) + '" placeholder="https://youtu.be/..."></label>' +
+        '</div>' +
+        '<label class="ed-field"><span>링크 버튼 문구 (선택)</span><input class="ed-input ed-mono" data-bind="videos.' + i + '.linkLabel" value="' + esc(v.linkLabel) + '" placeholder="YouTube에서 보기"></label>' +
+      '</article>';
+    }
+
     function caseEditHtml(c, i, total) {
       return '<article class="ed-card" data-idx="' + i + '">' +
         '<div class="ed-card-head">' +
@@ -1430,6 +1738,16 @@
         wh += (d.works || []).map(function (w, i) { return workEditHtml(w, i, d.works.length); }).join('');
         works.innerHTML = wh;
         attachEqDemo(works);
+      }
+
+      var vlist = document.getElementById('videosList');
+      if (vlist) {
+        var vbar = document.getElementById('videoFilters');
+        if (vbar) { vbar.hidden = true; vbar.innerHTML = ''; }
+        var vh = '<div class="ed-section-head"><p>VIDEO PRODUCTION · 영상 작업물 편집</p>' +
+          '<button type="button" class="abtn abtn-add" data-admin-action="vid-add">＋ 영상 작업 추가</button></div>';
+        vh += (d.videos || []).map(function (v, i) { return videoEditHtml(v, i, d.videos.length); }).join('');
+        vlist.innerHTML = vh;
       }
 
       var cases = document.getElementById('casesList');
@@ -1811,6 +2129,28 @@
       }
       else if (act === 'case-up') { swap(working.cases, idx, idx - 1); renderEdit(working); updateStateText(); }
       else if (act === 'case-down') { swap(working.cases, idx, idx + 1); renderEdit(working); updateStateText(); }
+      else if (act === 'vid-add') {
+        working.videos.push({ cat: 'band', kicker: 'VIDEO WORK · 2026', title: '새 영상 작업물', artist: '', roles: [], desc: '', specs: [], thumb: '', url: '', linkLabel: '' });
+        renderEdit(working); updateStateText(); focusLast('#videosList .ed-card', '.title');
+      }
+      else if (act === 'vid-del') {
+        confirmDelete('영상 작업물 삭제', working.videos[idx] && working.videos[idx].title, function () {
+          working.videos.splice(idx, 1); renderEdit(working); updateStateText();
+        });
+      }
+      else if (act === 'vid-up') { swap(working.videos, idx, idx - 1); renderEdit(working); updateStateText(); }
+      else if (act === 'vid-down') { swap(working.videos, idx, idx + 1); renderEdit(working); updateStateText(); }
+    });
+
+    /* ---------- video works filter (view mode) ---------- */
+    document.addEventListener('click', function (e) {
+      if (editing) return;
+      var btn = e.target.closest ? e.target.closest('[data-vfilter]') : null;
+      if (!btn) return;
+      var key = btn.getAttribute('data-vfilter');
+      if (!key || key === activeVFilter) return;
+      activeVFilter = key;
+      renderVideoView(working || savedData || baseData || DEFAULT_DATA);
     });
 
     /* ---------- import file ---------- */

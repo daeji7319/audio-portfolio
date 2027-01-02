@@ -2,17 +2,18 @@
 
 Live FOH · Broadcast Audio · Mixing & Mastering 포트폴리오 (정적 웹사이트, GitHub Pages).
 
-- 구성: `index.html`, `styles.css`, `app.js`, `data.json`, `media/tracks.js`, `media/aspartame-before-raw.mp3`, `media/aspartame-after-master.mp3`, `favicon.svg`
+- 구성: `index.html`, `styles.css`, `app.js`, `data.json`, `media/tracks.js`, `media/aspartame-before-raw.mp3`, `media/aspartame-after-master.mp3`, `assets/video/*.jpg`, `favicon.svg`
 
 ## 섹션
 
 1. Hero / Overview — Live FOH · Broadcast Audio · Mixing & Mastering
 2. Works — 라이브 밴드 영상(《월아한마당》), 배구 생중계, 방송부 장비·행사 관리 웹앱, EQ 귀 트레이닝 데모
-3. Case Studies — 문제 / 판단 근거 / 실제 조치 / 결과 · 배운 점 4단계 실전 트러블슈팅 3건 (FOH·송출 버스 분리, 백보컬 더커, REAPER 보컬·마스터링)
-4. Signal Flow — X32 Live Signal Flow 인터랙티브 다이어그램 (Main LR / Mix Bus 9·10)
-5. Workflow — REAPER 보컬·마스터 체인 + Before/After A/B 플레이어
-6. Gear & Tools — Behringer X32, REAPER, Premiere Pro, CapCut, OBS Studio, Web
-7. Contact — 연락처 (비어 있으면 `연락처 추가 예정` 표시)
+3. Video Production — 직접 촬영·편집한 영상 작업물 6장(밴드부 멀티캠 2편, 댄스부 VAMOS 2편, 축제 패러디 예고편, 방송부 인스타그램 3분할 배너). 썸네일은 `assets/video/`에 번들, 확인된 YouTube 링크만 버튼 노출, 분류 필터(전체/라이브 밴드/댄스부/예고편/브랜딩) 지원
+4. Case Studies — 문제 / 판단 근거 / 실제 조치 / 결과 · 배운 점 4단계 실전 트러블슈팅 3건 (FOH·송출 버스 분리, 백보컬 더커, REAPER 보컬·마스터링)
+5. Signal Flow — X32 Live Signal Flow 인터랙티브 다이어그램 (Main LR / Mix Bus 9·10)
+6. Workflow — REAPER 보컬·마스터 체인 + Before/After A/B 플레이어
+7. Gear & Tools — Behringer X32, REAPER, Premiere Pro, CapCut, OBS Studio, Web
+8. Contact — 연락처 (비어 있으면 `연락처 추가 예정` 표시)
 
 ## 관리자 편집 모드 (PIN)
 
@@ -22,6 +23,7 @@ Live FOH · Broadcast Audio · Mixing & Mastering 포트폴리오 (정적 웹사
 - **편집 모드에서 고칠 수 있는 것**
   - Hero & Overview — 헤드라인 3줄, 소개 문구, `SESSION READOUT` 각 행(라벨/값/강조), Overview 3항목
   - Works — 프로젝트 제목·설명·분류 라벨·역할 태그·레이아웃, 영상 카드(제목/아티스트/설명/링크/썸네일) 추가·수정·삭제, 도구 카드(웹앱) 추가·수정·삭제, **새 프로젝트 추가 / 삭제 / 순서 변경**
+  - Video Production — 영상 작업물의 분류(필터)·라벨·제목·아티스트·역할 배지·설명·실무 스펙·썸네일 경로·링크 URL·버튼 문구, **영상 작업물 추가 / 삭제 / 순서 변경**
   - Case Studies — 태그·제목·장비 메타·`01 문제 / 환경` ~ `04 결과 / 배운 점`·실제 조치 목록(줄바꿈, `**굵게**` 지원)·수치 스펙, **케이스 추가 / 삭제 / 순서 변경**
   - Contact — `EMAIL`, `INSTAGRAM`, 선택 `NAME`(이름/닉네임). 비우면 방문자 화면에 `연락처 추가 예정` 유지, `NAME`은 비우면 숨김
   - Before / After A/B 음원 URL — `.mp3`/`.wav` 공개 직링크 2개

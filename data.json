@@ -138,6 +138,205 @@
       ]
     }
   ],
+  "videos": [
+    {
+      "cat": "band",
+      "kicker": "LIVE BAND · 2026 월아한마당",
+      "title": "밴드부 인트로 — 〈사랑하긴 했었나요〉",
+      "artist": "잔나비",
+      "roles": [
+        "Multicam",
+        "Audio Mix",
+        "Thumbnail"
+      ],
+      "desc": "2026 《월아한마당》 밴드부 ‘인트로’ 무대. 카메라 4대(캠코더 3대 + 카메라 1대)로 찍은 4K 원본을 프리미어 프로에서 멀티캠 편집하고, X32 믹서 음원에 REAPER 보컬 체인·마스터링을 적용했습니다. 무대 캡처 3장으로 유튜브 썸네일을 만들고 설명란 크레딧까지 정리했습니다.",
+      "specs": [
+        {
+          "k": "CAMERA",
+          "v": "4 CAMS · 4K"
+        },
+        {
+          "k": "AUDIO",
+          "v": "X32 → REAPER"
+        },
+        {
+          "k": "EDIT",
+          "v": "Premiere Pro"
+        },
+        {
+          "k": "THUMBNAIL",
+          "v": "1280×720"
+        }
+      ],
+      "thumb": "assets/video/band-saranghagin.jpg",
+      "url": "https://youtu.be/jlkpCuE3ZVU",
+      "linkLabel": "YouTube에서 보기"
+    },
+    {
+      "cat": "band",
+      "kicker": "LIVE BAND · 2026 월아한마당",
+      "title": "밴드부 인트로 — 〈넌 내게 반했어〉",
+      "artist": "노브레인",
+      "roles": [
+        "Multicam",
+        "Audio Mix",
+        "Caption",
+        "Thumbnail"
+      ],
+      "desc": "100GB가 넘는 4K 원본을 V1·V2 파형으로 수동 싱크해 편집하고, 흔들린 구간만 소스 시퀀스에서 안정화했습니다. TV 오버스캔에 맞춰 캡컷 자막 좌표를 보정하고 REAPER로 보컬·마스터를 마무리한 뒤, 유튜브 썸네일 2종과 인스타 릴스용 9:16 커버 2종을 제작했습니다.",
+      "specs": [
+        {
+          "k": "CAMERA",
+          "v": "4 CAMS · 4K"
+        },
+        {
+          "k": "EDIT",
+          "v": "Premiere Pro · CapCut"
+        },
+        {
+          "k": "AUDIO",
+          "v": "X32 → REAPER"
+        },
+        {
+          "k": "EXTRA",
+          "v": "Reels 9:16 Cover"
+        }
+      ],
+      "thumb": "assets/video/band-nonnaegae.jpg",
+      "url": "https://youtu.be/ybqtLrj-CHE",
+      "linkLabel": "YouTube에서 보기"
+    },
+    {
+      "cat": "dance",
+      "kicker": "DANCE STAGE · 2026 월아한마당",
+      "title": "댄스부 VAMOS — 〈NEON〉",
+      "artist": "A2O LITE",
+      "roles": [
+        "Stage Edit",
+        "Thumbnail"
+      ],
+      "desc": "《월아한마당》 댄스부 VAMOS의 〈NEON〉 무대 영상을 편집했습니다. 흰 의상 2인 컷 무대 캡처를 기준으로 양옆 검은 테두리와 앞쪽 스피커를 정리하고, 네온 블루 조명에 맞춰 1280×720 썸네일을 제작했습니다.",
+      "specs": [
+        {
+          "k": "SONG",
+          "v": "A2O LITE — NEON"
+        },
+        {
+          "k": "ROLE",
+          "v": "Stage Edit · Thumbnail"
+        },
+        {
+          "k": "FORMAT",
+          "v": "1280×720"
+        },
+        {
+          "k": "STYLE",
+          "v": "Neon Blue · Modern"
+        }
+      ],
+      "thumb": "assets/video/vamos-neon.jpg",
+      "url": "",
+      "linkLabel": ""
+    },
+    {
+      "cat": "dance",
+      "kicker": "DANCE STAGE · 2026 월아한마당",
+      "title": "댄스부 VAMOS — 〈체포하겠어〉",
+      "artist": "ILLIT",
+      "roles": [
+        "Stage Edit",
+        "Thumbnail"
+      ],
+      "desc": "VAMOS 무대 영상 2편 중 〈체포하겠어〉. 4명 전원의 표정이 가장 선명한 컷을 골라 인물 뒤에 큰 타이틀을 배치한 1280×720 썸네일을 제작하고, 〈NEON〉과 같은 모던 시리즈 톤으로 통일했습니다.",
+      "specs": [
+        {
+          "k": "SONG",
+          "v": "ILLIT — 체포하겠어"
+        },
+        {
+          "k": "ROLE",
+          "v": "Stage Edit · Thumbnail"
+        },
+        {
+          "k": "FORMAT",
+          "v": "1280×720"
+        },
+        {
+          "k": "STYLE",
+          "v": "Tilted Title · Modern"
+        }
+      ],
+      "thumb": "assets/video/vamos-arrest.jpg",
+      "url": "",
+      "linkLabel": ""
+    },
+    {
+      "cat": "trailer",
+      "kicker": "FESTIVAL TRAILER · 2026 월아한마당",
+      "title": "축제 패러디 예고편 《축제와 사는 남자》",
+      "artist": "2026 월아한마당",
+      "roles": [
+        "Ending Edit",
+        "Teaser Edit",
+        "Sound Design"
+      ],
+      "desc": "83.6초 원본의 9초 검은 공백을 1.13초 블랙 비트로 줄이고, 타이틀에 슬로우 푸시인·비네트·서브 드롭(68→36 Hz)을 넣어 75.5초 엔딩 편집본을 완성했습니다. 스포가 되는 대사와 날짜를 덜어낸 17.15초 인스타 릴스 티저(1080×1920)도 따로 제작했습니다.",
+      "specs": [
+        {
+          "k": "RUNTIME",
+          "v": "75.5s · 17.15s"
+        },
+        {
+          "k": "FORMAT",
+          "v": "1280×720 · 1080×1920"
+        },
+        {
+          "k": "EDIT",
+          "v": "Black beat 1.13s"
+        },
+        {
+          "k": "SOUND",
+          "v": "Sub drop 68→36 Hz"
+        }
+      ],
+      "thumb": "assets/video/festival-trailer.jpg",
+      "url": "https://youtu.be/AJVnep513pE",
+      "linkLabel": "YouTube에서 보기"
+    },
+    {
+      "cat": "branding",
+      "kicker": "CLUB BRANDING · INSTAGRAM",
+      "title": "방송부 @jinyang_jbbs 인스타그램 3분할 배너",
+      "artist": "",
+      "roles": [
+        "Branding",
+        "Graphic Edit",
+        "Photo Edit"
+      ],
+      "desc": "방송부 인스타그램 메인용 3분할 배너. 카메라·모니터 등 장비 사진을 흑백 누끼로 합성하고, 최신 글이 왼쪽에 붙는 인스타그램 그리드 특성에 맞춰 오른쪽(S) → 가운데(B) → 왼쪽(J) 순서로 올리면 J·B·S가 한 줄로 이어지게 설계한 1080×1440 3장 세트입니다.",
+      "specs": [
+        {
+          "k": "FORMAT",
+          "v": "3 × 1080×1440 (4:5)"
+        },
+        {
+          "k": "UPLOAD",
+          "v": "S → B → J (R → L)"
+        },
+        {
+          "k": "STYLE",
+          "v": "Monochrome · Editorial"
+        },
+        {
+          "k": "USE",
+          "v": "Instagram Main Grid"
+        }
+      ],
+      "thumb": "assets/video/jbbs-branding.jpg",
+      "url": "",
+      "linkLabel": ""
+    }
+  ],
   "cases": [
     {
       "tag": "LIVE FOH · BROADCAST — BEHRINGER X32",
